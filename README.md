@@ -35,4 +35,7 @@ Espacio organizado con las actividades, actas y documentos técnicos desarrollad
 - **Semana 6:** Documentación del Proyecto (Catálogo de Pruebas).
 
 ### UNIDAD 03
-Espacio preparado para los entregables, laboratorios, pruebas y evidencias correspondientes a la tercera unidad.
+Entregables de la tercera unidad:
+- **Semana 1:** Plan de Pruebas.
+- **Semana 3:** Avance del SRS y SAD.
+- **Semana 5:** Documentación del Proyecto (consolidado), Video Funcional, Informe Scrum e Informe de GitHub.
