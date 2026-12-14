@@ -38,4 +38,4 @@ Espacio organizado con las actividades, actas y documentos técnicos desarrollad
 Entregables de la tercera unidad:
 - **Semana 1:** Plan de Pruebas.
 - **Semana 3:** Avance del SRS y SAD.
-- **Semana 5:** Documentación del Proyecto (consolidado), Video Funcional, Informe Scrum e Informe de GitHub.
+- **Semana 5:** Video de Funcionalidad, Informe Scrum e Informe de GitHub.
